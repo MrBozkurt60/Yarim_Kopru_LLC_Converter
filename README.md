@@ -24,7 +24,9 @@ Anahtarlama frekansının ($f_s$), sistemin doğal rezonans frekansına ($f_r$) 
 **100 kHz (Optimal Rezonans Durumu):** Sistemin doğal rezonans noktasına en yakın olduğu frekanstır. Rezonans tankının empedansı minimuma inmiş ve devrede maksimum güç transferi sağlanmıştır.
 
 **Sistem Verimi:** %94.43
+
 **Çıkış Gücü:** 182.4 W
+
 **Primer Akım THD Değeri:** %2.687 
 
 <img width="1413" height="677" alt="301" src="https://github.com/user-attachments/assets/cf0148fe-bf64-4002-a316-53a875455e2b" />
@@ -33,6 +35,7 @@ Anahtarlama frekansının ($f_s$), sistemin doğal rezonans frekansına ($f_r$) 
 Anahtarlama frekansı rezonans noktasının altına düştüğünde, sistemin ZVS (Zero Voltage Switching) avantajını kaybetmeye başladığı ve reaktif güç dolaşımının arttığı gözlemlenmiştir.
 
 **Sistem Verimi:** %25.32 
+
 **Primer Akım THD Değeri:** %24.01 
 
 <img width="1422" height="692" alt="302" src="https://github.com/user-attachments/assets/3b0bd3eb-70f9-4057-8c15-68f10d2014e4" />
@@ -41,6 +44,7 @@ Anahtarlama frekansı rezonans noktasının altına düştüğünde, sistemin ZV
 Frekans rezonans noktasının üzerine çıkarıldığında, çıkış gerilimini regüle etmek için güç transferinin kısıtlandığı bölgeye geçilmiştir.
 
 **Sistem Verimi:** %36.75
+
 **Primer Akım THD Değeri:** %13.5
 
 <img width="1421" height="677" alt="303" src="https://github.com/user-attachments/assets/a71bf136-3178-4602-808c-8f88b1b5812c" />
